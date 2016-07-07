@@ -83,4 +83,84 @@ Ese mismo año el Centro Nacional para Aplicaciones de Supercomputación de Illi
 
 En pocos años se crearon muchas paginas web, se desarrollaron nuevos navegadores y comenzó la revolución de la WWW, y el tráfico de información se volvió enorme.
 
+##Comercialización de Internet 
+
+ARPANET fue el estudio original que llevo a la construcción de Internet, financiados por el Departamento de Defensa de Estados Unidos (DoD).
+
+La primera computadora que se conecto a la red fue en la Universidad de California en Los Angeles, luego se sumaron Stanford, Santa Barbara y Utah. Durante los posteriores 10 años se expandio esta red de manera academica sin tomar, tanto en cuenta la parte comercial. El protocolo TCP/IP fue probado sobre ARPANET y se convirtió en su protocolo por defecto en 1983, el mismo año Paul Mockapetris trabajaba en el Sistema de Nombres de Dominio (DNS).
+
+Poco a poco otras organizaciones prestarían mas atención al uso de una red y de Internet, por lo que la NSF (Fundación Nacional para la Ciencia de Estados Unidos), mandaría el encargo de construir NSFNET, sistema que sustituirá a ARPANET, ARPANET dejo de funcionar en 1990. Paralelamente se desarrollaban otras redes regionales en los distintos continentes.
+
+Varias de estas redes regionales se volvieron en líderes para la comunicación en sus respectivos países/regiones y aportaron de gran magnitud al desenvolvimiento global de Internet.
+
+El desenvolvimiento de NSFNET fue conectándose mayormente con redes comerciales, fue cuando la NFS se dio cuenta que sería el sector privado el que impulsaría lo que es, ahora Internet.
+
+Debido a la gran demanda del sector privado, la NSFNET tuvo que otorgar la red y varias funcionalidades como en DNS al sector privado estadounidense. En 1991 se creó la ley de Ley de computación y comunicaciones de alto rendimiento, que sento las bases para la Infraestructura Nacional de Información (NII) en la administración de Bill Clinton en 
+1993.
+
+**El NII es fundamental, pues es una propuesta de un despliegue, por parte del gobierno estadounidense, para promover y proveer el acceso de información, tecnología, educación, y mejoras en los negocios, de manera “razonable” en términos de costos, en la que la ubicación geográfica no sea un obstáculo para que distintos estudiantes accedan a estudios en otras áreas del país, de esta manera se fortalecerá la economía del país, dará mayor oportunidad de empleo para sus habitantes, pues se concibió el impacto que tendría y que (en ese momento) estaba sucediendo en los Estados Unidos. Para este despliegue se tenía como actor principal al sector privado, mediante esta iniciativa se involucraba al Gobierno, y a cualquier otro actor interesado en el tema, de una “red de redes” que proveería grandes beneficios para el país.**
+
+Hubo ciertas tensiones por parte de la comunidad académica, y en el sector comercial.
+
+A pesar de los objetivos definidos en el NII, la NSF convoco presentación de propuestas para la comercialización de Internet:, entre ellas 
+
+* Despliegue de puntos de acceso a la red (NAP)
+* Interconexión de redes comerciales
+* Gestión del DNS (Sistema de Nombres de Dominio)
+* Provisión de servicios de información
+
+La estructura de estos acuerdos serian fundamentales para la Gobernanza de Internet, especialmente el DNS.
+
+**NAP (Network Access Point):** Fueron estaciones, de comunicación de datos, con los cuales los ISP (Proveedor de Servicio de Internet) intercambiaban tráfico, reemplazando así a la NSFNET. Las NAP evolucionaron y actualmente son los denominados IXP (Internet Exchange Point), que forman una gran parte de la infraestructura global de Internet.
+ 
+Las NAP empezaron como un estudio académico patrocinado por el gobierno, sector privado para formar una red de redes. Los últimos obstáculos para transferencia de datos masivos seria en 1995, año que la NSFNET daría por finalizado su servicio como backbone de Internet y dejo de dar el servicio.
+Gestión de Internet
+
+Uno de los aspectos más importantes de Internet, fue su manera de organización, de “gobernar” **ya que rompía con los esquemas de la política actual**, por ejemplo en 1986 se creó el IETF (Internet Engineering Task Force), que actuaría como organización sin fines de lucro y de voluntariado para crear nuevos protocolos y establecer estándares para Internet de manera técnica. 
+
+Esto genero un nuevo marco de trabajo para la política actual en aquel entonces, pues surgiría una nueva manera de gobernanza que podría ser tomada como modelo, para el futuro.
+
+En la Declaracion de la independencia del ciberespacio de John Perry Barlow se habla sobre: **rechazo el control gubernamental sobre Internet afirmo que las comunidades electrónicas estaban formando su propio contrato social**, su manera de gobernar, fue esta iniciativa la que promovio las bases para la gobernanza de internet, además que se inspiro en el modelo de la red y del protocolo TCP/IP, el cual permitia generar comunicación dentro de esa red, mediante el acceso a una computadora, evitando barreras tradicionales. 
+
+Aunque el discurso sobre la gobernanza de internet cambiaría mucho luego, en la que sería un medio de interacción para las partes interesadas (stakeholders), y **aun no se ha llegado al acuerdo de un modelo de gobernanza optimo, por lo que sigue en debate**.
+
+## Nombres y números de dominio 
+
+Unos de los problemas latentes de la gobernanza de internet es la designación de nombres de dominio y direcciones IP de los usuarios. A un principio esta tarea fue dirigida por una sola persona: Jon Postel, quien en 1981 estuvo a cargo de asignar un nombre y número de dominio a los que deseen conectarse a la red, de hecho sería el primer empleado de lo que se conoce actualmente como la IANA (Internet Assigned Numbers Authority), la IANA se ocupa de la coordinación global de direcciones IP. Es decir Jon Postel estaba a cargo de gestionar apropiadamente todas las solicitudes para nombres de dominio (de todo nivel).
+
+La manera en la que se gestionaba dicho sistema era dictado por sus creadores, al tomar en cuenta a distintos actores, se cuestionó el modelo actual.
+
+Se incorporaron nuevos actores con distintos intereses, por lo que se generó una gestión/gobernanza de Internet, que empezó a implicar a nuevas culturas y puntos de vista profesionales. La toma de decisiones impulsada por la comunidad inicial de Internet carecia de formalidades necesarias para involucrar a nuevos actores. El punto de mayor tensión por los nombres y números de dominio tuvo inicio a principios de los 90’s cuando la NSF firmo un acuerdo con una empresa privada NSI (Network Solutions) para brindar servicios mediante NSFNET.
+
+## DNS
+
+El Sistema de Nombres de Dominio, utiliza un dominio,  por ejemplo: www.raspberrypi.com, y lo convierte en una dirección IP (que es la dirección que utiliza el computador en la red como identificador único, dentro de esta), mediante el DNS se permite al usuario que se conecte o acceda a un servicio remoto utilizando un nombre de dominio, y no así una dirección IP, pues una dirección IP es más difícil de entender y recordar, pues una dirección IPv4 luce así: 169.254.107.137. Por el lado inverso el rDNS, es el servicio que convierte una dirección IP a un dominio. 
+Fue desarrollado por Paul Mockapetris en la Universidad del Sur de California, la estructura del DNS tiene tres aspectos fundamentales:
+
+* El espacio de nombres de dominio, es un espacio estructurado en forma de “árbol”.
+* Los servidores de nombres, tienen la información sobre los dominios y su estructura arbolada.
+* Los programas que extraen información de ciertos servidores, en respuesta de las solicitudes del usuario.
+
+En 1992 la NSF otorgo a Network Solutions, Inc, un contrato para registrar/gestionar todos los dominios de nivel superior TLD’s (Top Level Domain), como lo es: .org, .com, .net. En 1995 la NSF autorizo a la NSI que cobrará por el registro de nombre de dominio. Esta iniciativa puso en alerta a la comunidad de Internet, con respecto a una monopolización y monetización del DNS. Como solución se creó la ICANN (Corporacion para la Asignación de Números y Nombres) en Internet en 1998. 
+
+En un principio el gobierno de Estados Unidos se mantuvo al margen del tema, pero con los modelos de gobernanza propuestos, infraestructura y DNS, el gobierno tuvo que dar un paso al frente para hacerse cargo de estos problemas. El resultado fue la declaración de política por parte de la NTIA (Administración Nacional de Telecomunicaciones e Información), respecto a la gestión de los nombres y números de dominio, gracias a esto se dio paso a la creación de ICANN, dado que la NTIA destacaba la necesidad de mayor estabilidad para la gestión del DNS, este documento contiene los principios fundamentales para la gestión del DNS: 
+
+* Estabilidad
+* Competencia
+* Coordinacion privada, de abajo hacia arriba
+* Representación
+
+**En 1998 la NTIA contrato a la ICANN para que realizará las funciones de la IANA.**
+
+## El papel de la comunidad técnica
+
+En el inicio de Internet, la red de redes fue gestionada y desarrollada por un conjunto de colegas asociados a Universidades estadounidenses, que compartían una misma idea, y establecieron el modelo de internet, refiriéndose al libre acceso de información, estándares abiertos y oposición a algun tipo de regulación por parte del gobierno.
+Las distintas organizaciones ligadas a lo que se ha llamado la comunidad técnica, se pueden mencionar a los siguientes:
+
+* Internet Society (ISOC)
+* IAB (Consejo de Arquitectura de Internet)
+* IETF (Fuerza de Trabajo en Ingeniería de Internet)
+* W3C (Consorcio de la World Wide Web)
+* ICANN (La Corporación para la Asignación de Números y Nombres en Internet)
+* Los registros regionales de Internet (RIR), incluidos AFRINIC, APNIC, ARIN, LACNIC y RIPE NCC
 
